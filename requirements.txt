@@ -1,6 +1,6 @@
 fastapi
 uvicorn[standard]
-tensorflow==2.10.0
+tensorflow==2.20.0
 stardist
 csbdeep
 opencv-python-headless
